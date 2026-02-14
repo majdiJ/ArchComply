@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Icon files
+Icon
+# Resource forks
+._*
+
+# Thumbnails and Windows files
+Thumbs.db
+ehthumbs.db
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs
+.vscode/
+.idea/
+
+# Misc
+*.swp
+.DS_Store
+**/.DS_Store
+
+# End of file
